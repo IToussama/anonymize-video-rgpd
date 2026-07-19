@@ -1,0 +1,3 @@
+opencv-contrib-python>=4.9.0   # inclut le module dnn + les cascades Haar (visages ET plaques)
+numpy>=1.26.0
+psutil>=5.9.0
